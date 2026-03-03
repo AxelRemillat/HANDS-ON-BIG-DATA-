@@ -1,0 +1,78 @@
+/* === Reset & Base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* === Header === */
+header {
+  background: linear-gradient(135deg, #16213e, #0f3460);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 3px solid #e94560;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #a0a0c0;
+  font-size: 1.1rem;
+  margin-top: 8px;
+}
+
+/* === Section Projets === */
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  color: #e94560;
+  margin-bottom: 24px;
+  border-left: 4px solid #e94560;
+  padding-left: 12px;
+}
+
+/* === Cartes Projet === */
+.projet {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.projet:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(233, 69, 96, 0.2);
+}
+
+.projet h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #16213e;
+  color: #a0a0c0;
+  border-top: 1px solid #0f3460;
+  margin-top: 40px;
+}
